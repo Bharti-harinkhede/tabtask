@@ -1,0 +1,23 @@
+.tabheading{
+    list-style: none;
+    display: flex;
+    background-color: #333;
+}
+.tabheading li{
+    flex-grow: 1;
+    padding: 10px;
+    cursor: pointer;
+    text-transform: capitalize;
+    color: #fff;
+    text-align: center;
+}
+.tabheading li.active{
+    background-color: aqua;
+}
+.tabcontent .card{
+    display: none;
+    background-color: grey;
+}
+.tabcontent .card.active{
+    display: block;
+}
